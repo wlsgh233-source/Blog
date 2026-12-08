@@ -482,6 +482,10 @@ document.querySelectorAll("button[data-tag]").forEach((btn) => {
   });
 });
 
+function withTimeout(promise, ms) {
+  return Promise.race([promise, new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), ms))]);
+}
+
 function buildGrid() {
   const grid = document.getElementById("grid");
   IMAGES.forEach((it, i) => {
@@ -497,15 +501,17 @@ function buildGrid() {
     btn.addEventListener("click", async () => {
       btn.disabled = true; btn.textContent = "복사 중...";
       try {
-        const res = await fetch(img.src);
-        const blob = await res.blob();
-        const png = blob.type === "image/png" ? blob : await toPng(blob);
-        await navigator.clipboard.write([new ClipboardItem({ "image/png": png })]);
+        await withTimeout((async () => {
+          const res = await fetch(img.src);
+          const blob = await res.blob();
+          const png = blob.type === "image/png" ? blob : await toPng(blob);
+          await navigator.clipboard.write([new ClipboardItem({ "image/png": png })]);
+        })(), 7000);
         btn.textContent = "복사 완료 · Ctrl+V";
         setTimeout(() => { btn.textContent = "PNG로 복사"; btn.disabled = false; }, 2200);
       } catch (e) {
-        btn.textContent = "복사 실패 — 길게 눌러 저장";
-        setTimeout(() => { btn.textContent = "PNG로 복사"; btn.disabled = false; }, 2600);
+        btn.textContent = "복사 안 됨 — 원본 열기로 저장";
+        setTimeout(() => { btn.textContent = "PNG로 복사"; btn.disabled = false; }, 2800);
       }
     });
     const open = document.createElement("a");
