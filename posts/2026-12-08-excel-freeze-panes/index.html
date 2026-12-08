@@ -135,7 +135,7 @@
         <tr><td class="g">■</td><td>대제목</td><td>글자 크기 <b>24px(제목)</b> + 굵게 + 줄 아래 가로 구분선</td></tr>
         <tr><td class="g">▶</td><td>소제목</td><td>글자 크기 <b>19px(소제목)</b> + 굵게 + 줄 아래 가로 구분선</td></tr>
         <tr><td class="g">본문</td><td>본문 글자</td><td><b>15px</b> · 이미지 캡션은 <b>13px 회색</b></td></tr>
-        <tr><td class="g">**...**</td><td>굵게</td><td><b>굵게(Bold)</b> — 한 줄 결론·지금 조회할 것 같은 라벨, 금액·기관 이름</td></tr>
+        <tr><td class="g">**...**</td><td>굵게</td><td><b>굵게(Bold)</b> — 한 줄 결론·헷갈리는 것 같은 라벨, 메뉴 경로·단축키·셀 주소</td></tr>
         <tr><td class="g">&gt; 로 시작하는 세 줄</td><td>인용구</td><td><b>인용구 박스</b>로 감싸기(한 줄 결론 / 헷갈리는 것 / 먼저 할 일)</td></tr>
         <tr><td class="g">|</td><td>표</td><td>에디터 <b>표 버튼</b>으로 진짜 표 생성 + 첫 행(제목 줄) <b>연한 배경색</b></td></tr>
       </tbody>
@@ -162,15 +162,15 @@
       인용구 문구(한 줄 결론)를 기준으로 툴바 서식을 입힐 수 있습니다.
       1부를 붙여넣고 그 끝에 2부를 이어 붙이세요.</p>
     <div class="legend">
-      <span><b>■</b> 13개 — 대제목</span>
-      <span><b>▶</b> 25개 — 소제목</span>
+      <span><b>■</b> 15개 — 대제목</span>
+      <span><b>▶</b> 45개 — 소제목</span>
       <span><b>|</b> 표 4개 — 진짜 표</span>
-      <span><b>**</b> 70곳 — 굵게</span>
+      <span><b>**</b> 88곳 — 굵게</span>
       <span><b>[이미지 N 삽입 위치]</b> 6곳</span>
       <span><b>📌 함께 보면 좋은 글</b> 하단</span>
     </div>
 
-    <div class="parthead" id="part1-head"><h3>1부 (도입 · 상한액 기준 · 분위 · 사전급여/사후환급 · 제외 항목)</h3>
+    <div class="parthead" id="part1-head"><h3>1부 (도입 · 고정 규칙 · 첫 행·첫 열 · 동시 고정 · 해제 · 단축키 · 인쇄 제목)</h3>
       <span>6,497자</span></div>
     <pre class="doc" id="pre-part1">표가 스무 줄만 넘어가도 머리글은 사라집니다. 스크롤을 조금 내리는 순간 1행에 있던 **거래처명·날짜·금액·비고**가 화면 위로 밀려나고, 남는 것은 숫자만 늘어선 줄입니다. 세 번째 열이 매출인지 반품인지 다시 세어 보게 되는 그 순간이면, 엑셀 틀 고정이 필요한 상황입니다.
 
@@ -331,7 +331,7 @@
 
 [이미지 4 삽입 위치]</pre>
 
-    <div class="parthead" id="part2-head"><h3>2부 (조회·신청 · 서류 · 지급동의계좌 · 2026년 변경 · FAQ · 마무리)</h3>
+    <div class="parthead" id="part2-head"><h3>2부 (버전·기기별 메뉴 · 문제 해결 · 실무 예시 · 자주 하는 실수 · FAQ · 마무리)</h3>
       <span>6,140자</span></div>
     <pre class="doc" id="pre-part2">■ 버전과 기기별 메뉴 위치
 
@@ -561,7 +561,7 @@ const GUIDE = `🎨 제미나이용 네이버 스마트에디터 서식 가이�
    · 첫 행(화면에 남기고 싶은 부분 | 선택할 셀 | 고를 명령)은 연한 배경색
 7) [이미지 N 삽입 위치] 표시는 지우고 그 자리에 N번 이미지를 넣습니다. (캡션 13px 회색)
 8) 서식을 다 입힌 뒤 ** 기호는 반드시 지워 주세요. 최종 글에 ** 가 남으면 안 됩니다.`;
-const IMAGES = [{"file": "01_cover.jpg", "title": "대표 이미지 — 스크롤해도 머리글은 그대로", "pos": "세 줄 요약 다음", "note": "자체 제작"}, {"file": "02_rule_selection.png", "title": "선택한 셀의 위쪽과 왼쪽이 고정되는 규칙 도해", "pos": "'규칙은 하나입니다' 표 아래", "note": "자체 제작"}, {"file": "03_cheatsheet.png", "title": "무엇을 남길까 — 선택 셀과 명령 치트시트", "pos": "'첫 행 고정' 설명 다음", "note": "자체 제작"}, {"file": "04_screen_vs_print.png", "title": "화면 고정과 인쇄 반복은 다른 기능", "pos": "'틀 고정과 인쇄 제목' 비교표 아래", "note": "자체 제작"}, {"file": "05_devices.png", "title": "버전·기기별 메뉴 위치", "pos": "'버전과 기기별 메뉴 위치' 표 아래", "note": "자체 제작"}, {"file": "06_checklist.png", "title": "안 될 때 확인 순서와 마무리 체크", "pos": "'안 될 때 확인할 것' 문단 다음", "note": "자체 제작"}];
+const IMAGES = [{"file": "01_cover.jpg", "title": "대표 이미지 — 스크롤해도 머리글은 그대로", "pos": "세 줄 요약 다음", "note": "자체 제작"}, {"file": "02_rule_selection.png", "title": "선택한 셀의 위쪽과 왼쪽이 고정되는 규칙 도해", "pos": "'규칙은 하나입니다' 표와 '고정선은 굵은 선' 문단 다음", "note": "자체 제작"}, {"file": "03_cheatsheet.png", "title": "무엇을 남길까 — 선택 셀과 명령 치트시트", "pos": "'첫 행 고정' 설명 끝, '첫 열 고정' 위", "note": "자체 제작"}, {"file": "04_screen_vs_print.png", "title": "화면 고정과 인쇄 반복은 다른 기능", "pos": "'틀 고정과 인쇄 제목' 문단 끝(1부 마지막)", "note": "자체 제작"}, {"file": "05_devices.png", "title": "버전·기기별 메뉴 위치", "pos": "'버전과 기기별 메뉴 위치' 표 아래", "note": "자체 제작"}, {"file": "06_checklist.png", "title": "안 될 때 확인 순서와 마무리 체크", "pos": "'안 될 때 확인할 것' 문단 다음, 실무 예시 위", "note": "자체 제작"}];
 
 function msg(id, ok, text) {
   const el = document.getElementById(id);
