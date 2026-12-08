@@ -65,7 +65,9 @@
   .name { font-weight:700; font-size:15px; }
   .pos { font-size:13px; color:var(--muted); text-align:right; }
   a.file { font-size:12px; color:var(--muted); }
-  .topbar { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:12px; font-size:14px; }
+  .topbar { display:flex; justify-content:flex-start; flex-wrap:wrap; align-items:center; gap:16px; margin-bottom:12px; font-size:14px; }
+  .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+  .topbar a:hover { text-decoration:underline; }
   .badge { display:inline-block; font-size:12px; font-weight:700; padding:3px 9px; border-radius:999px;
     background:var(--wait-bg); color:var(--wait); white-space:nowrap; }
   .badge.done { background:var(--ok-bg); color:var(--ok); }
