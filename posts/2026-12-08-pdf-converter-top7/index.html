@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>무료 PDF 변환 사이트 TOP 7｜워드·엑셀·PPT·이미지 한 번에 PDF로 · 발행 대기</title>
+<meta name="robots" content="noindex, nofollow" />
+<style>
+  :root {
+    --bg:#f6f4ef; --card:#fff; --text:#1c1b18; --muted:#6b675e; --border:#e5e0d5;
+    --accent:#1a5cff; --accent-hover:#1248d1; --ok:#137333; --ok-bg:#e6f4ea;
+    --err:#b3261e; --err-bg:#fce8e6; --chip:#f1eee6; --wait:#8a6b00; --wait-bg:#fff4d6;
+    --guide-bg:#f3f0ff; --guide-border:#c9bdf0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#141413; --card:#1f1e1c; --text:#f3f1ec; --muted:#a6a197; --border:#33312c;
+      --accent:#4c82ff; --accent-hover:#6c98ff; --ok:#81c995; --ok-bg:#173321;
+      --err:#f28b82; --err-bg:#3c1816; --chip:#2a2825; --wait:#f5d98b; --wait-bg:#3a2f10;
+      --guide-bg:#241f3a; --guide-border:#4a3f77;
+    }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:20px 16px 56px; background:var(--bg); color:var(--text);
+    font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    line-height:1.55; -webkit-text-size-adjust:100%; }
+  .wrap { max-width:1080px; margin:0 auto; }
+  a { color:var(--accent); }
+  h1 { font-size:22px; font-weight:700; margin:6px 0 8px; line-height:1.4; }
+  h2.sec { font-size:17px; margin:30px 0 10px; }
+  h2 { font-size:18px; }
+  .sub { margin:0; font-size:14px; color:var(--muted); }
+  .note { font-size:13px; color:var(--muted); margin:6px 0 0; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:15px; margin-bottom:14px; }
+  .kv { display:grid; grid-template-columns:80px 1fr; gap:8px 10px; font-size:14px; margin:0; }
+  .kv dt { color:var(--muted); }
+  .kv dd { margin:0; word-break:break-word; }
+  .row { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; align-items:center; }
+  button { padding:9px 13px; border:0; border-radius:10px; background:var(--accent); color:#fff;
+    font-size:14px; font-weight:600; cursor:pointer; font-family:inherit; }
+  button:hover { background:var(--accent-hover); }
+  button.ghost { background:transparent; color:var(--accent); border:1px solid var(--accent); }
+  button:disabled { opacity:.6; cursor:wait; }
+  .tagchips { display:flex; flex-wrap:wrap; gap:6px; }
+  .chip { display:inline-flex; align-items:center; gap:4px; background:var(--chip); border-radius:999px;
+    padding:4px 4px 4px 10px; font-size:13px; }
+  .chip button { padding:3px 8px; font-size:12px; border-radius:999px; background:transparent;
+    color:var(--accent); border:1px solid var(--border); }
+  .chip button:hover { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .status { font-size:13px; padding:7px 10px; border-radius:8px; display:none; margin-top:8px; }
+  .status.ok { display:block; color:var(--ok); background:var(--ok-bg); }
+  .status.err { display:block; color:var(--err); background:var(--err-bg); }
+  .topbar { display:flex; justify-content:flex-start; flex-wrap:wrap; align-items:center; gap:16px; margin:0 0 14px; font-size:14px; }
+  .topbar a { color:var(--accent); text-decoration:none; font-weight:600; }
+  .topbar a:hover { text-decoration:underline; }
+  .badge { display:inline-block; font-size:12px; font-weight:700; padding:3px 9px; border-radius:999px;
+    background:var(--wait-bg); color:var(--wait); white-space:nowrap; }
+  .badge.new { background:#fde8e6; color:#b3261e; }
+  .meta-row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; font-size:13px; color:var(--muted); margin:0 0 6px; }
+  .dot::before { content:"·"; margin:0 6px; }
+  /* 🎨 제미나이 서식 가이드 박스 */
+  .guide { background:var(--guide-bg); border:2px solid var(--guide-border); border-radius:14px;
+    padding:16px; margin-bottom:14px; }
+  .guide h2 { margin:0 0 4px; font-size:18px; }
+  .guide .lead { margin:0 0 12px; font-size:13.5px; color:var(--muted); }
+  .guide table { border-collapse:collapse; width:100%; font-size:14px; }
+  .guide th, .guide td { border:1px solid var(--guide-border); padding:8px 10px; text-align:left; vertical-align:top; }
+  .guide th { background:#ffffff88; font-size:12.5px; color:var(--muted); font-weight:700; white-space:nowrap; }
+  @media (prefers-color-scheme: dark) { .guide th { background:#ffffff12; } }
+  .guide td.g { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-weight:700; white-space:nowrap; }
+  .guide .warn { margin:12px 0 0; font-size:13.5px; font-weight:700; color:var(--err); }
+  .guide code { background:#ffffffcc; border-radius:4px; padding:1px 5px; font-size:12.5px; }
+  @media (prefers-color-scheme: dark) { .guide code { background:#ffffff18; } }
+  .parthead { display:flex; flex-wrap:wrap; align-items:baseline; gap:10px; margin:22px 0 8px; }
+  .parthead h3 { margin:0; font-size:16px; }
+  .parthead span { font-size:13px; color:var(--muted); }
+  pre.doc { white-space:pre-wrap; word-break:break-word; margin:0; padding:16px; background:var(--card);
+    border:1px solid var(--border); border-radius:12px; font-family:inherit; font-size:14.5px; line-height:1.85; }
+  .legend { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13px; color:var(--muted); margin:10px 0 0; }
+  .legend b { color:var(--text); font-family:ui-monospace,SFMono-Regular,Menlo,monospace; }
+  .grid { display:grid; grid-template-columns:1fr; gap:14px; }
+  @media (min-width:720px) { .grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  .imgcard { background:var(--card); border:1px solid var(--border); border-radius:14px; overflow:hidden;
+    display:flex; flex-direction:column; }
+  .thumb { width:100%; aspect-ratio:16/9; object-fit:cover; display:block; background:#00000010; }
+  .body { padding:12px 14px 14px; display:flex; flex-direction:column; gap:8px; }
+  .name { font-weight:700; font-size:15px; }
+  .pos { font-size:13px; color:var(--muted); }
+  pre.memo { white-space:pre-wrap; word-break:break-word; margin:10px 0 0; padding:14px; background:var(--bg);
+    border:1px solid var(--border); border-radius:10px; font-family:inherit; font-size:13px; line-height:1.7; }
+  details summary { cursor:pointer; font-size:14px; font-weight:600; color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a href="../../">← 목록으로</a>
+    <a href="../2026-12-08-jpg-to-pdf-top7/">← 짝 글: JPG PDF 변환 TOP 7</a>
+    <a href="../2026-12-08-pdf-jpg-top7/">← 짝 글: PDF JPG 변환 TOP 7</a>
+  </div>
+
+  <div class="meta-row">
+    <span class="badge new">신규</span>
+    <span class="badge">대기중</span>
+    <span class="dot">software</span>
+    <span class="dot">이미지 6장</span>
+    <span class="dot">2026-12-08 (화)</span>
+    <span class="dot">본문 9,542자(공백 포함)</span>
+  </div>
+  <h1>무료 PDF 변환 사이트 TOP 7｜워드·엑셀·PPT·이미지 한 번에 PDF로</h1>
+  <p class="sub">기호(■ · ▶ · ** · |)를 지우지 않은 <strong>평문</strong>으로 복사해, 제미나이가 툴바 서식을 입히기 좋게 만든 페이지입니다. 1부 → 2부 순서로 붙여넣고, <code>[이미지 N 삽입 위치]</code>를 지운 뒤 아래 이미지를 순서대로 올리세요.</p>
+
+  <h2 class="sec">1. 발행정보</h2>
+  <div class="card">
+    <dl class="kv">
+      <dt>제목</dt><dd>무료 PDF 변환 사이트 TOP 7｜워드·엑셀·PPT·이미지 한 번에 PDF로</dd>
+      <dt>카테고리</dt><dd>software</dd>
+      <dt>공개</dt><dd>전체공개</dd>
+      <dt>태그</dt><dd><div class="tagchips"><span class="chip">PDF변환사이트<button type="button" data-tag="0" title="이 태그만 복사">복사</button></span><span class="chip">무료PDF변환<button type="button" data-tag="1" title="이 태그만 복사">복사</button></span><span class="chip">워드PDF변환<button type="button" data-tag="2" title="이 태그만 복사">복사</button></span><span class="chip">엑셀PDF변환<button type="button" data-tag="3" title="이 태그만 복사">복사</button></span><span class="chip">PPT PDF변환<button type="button" data-tag="4" title="이 태그만 복사">복사</button></span><span class="chip">이미지PDF변환<button type="button" data-tag="5" title="이 태그만 복사">복사</button></span><span class="chip">PDF24<button type="button" data-tag="6" title="이 태그만 복사">복사</button></span><span class="chip">iLovePDF<button type="button" data-tag="7" title="이 태그만 복사">복사</button></span><span class="chip">Smallpdf<button type="button" data-tag="8" title="이 태그만 복사">복사</button></span><span class="chip">AdobeAcrobat<button type="button" data-tag="9" title="이 태그만 복사">복사</button></span></div></dd>
+    </dl>
+    <div class="row">
+      <button type="button" data-copy="title">제목 복사</button>
+      <button type="button" data-copy="tags">태그 10개 복사</button>
+      <button type="button" class="ghost" data-copy="meta">발행정보 전체 복사</button>
+    </div>
+    <div class="status" id="st-meta"></div>
+  </div>
+
+  <div class="guide">
+    <h2>🎨 제미나이 네이버 에디터 서식 가이드</h2>
+    <p class="lead">본문을 스마트에디터 ONE에 붙여넣은 뒤 아래 기준으로 툴바 서식을 입히면 됩니다. 기호(■ · ▶ · | · **)는 서식의 기준일 뿐, 최종 글에는 남기지 않습니다.</p>
+    <table>
+      <thead><tr><th>기호</th><th>적용</th><th>서식</th></tr></thead>
+      <tbody>
+        <tr><td class="g">■</td><td>대제목</td><td>글자 크기 <b>24px(제목)</b> + 굵게 + 줄 아래 가로 구분선</td></tr>
+        <tr><td class="g">▶</td><td>소제목</td><td>글자 크기 <b>19px(소제목)</b> + 굵게 + 줄 아래 가로 구분선</td></tr>
+        <tr><td class="g">본문</td><td>본문 글자</td><td><b>15px</b> · 이미지 캡션은 <b>13px 회색</b></td></tr>
+        <tr><td class="g">**...**</td><td>굵게</td><td><b>굵게(Bold)</b> — 사이트 이름, <code>한 줄 결론</code>·<code>변환 전에 확인할 것</code> 같은 라벨 포함</td></tr>
+        <tr><td class="g">&gt; 로 시작하는 세 줄</td><td>인용구</td><td><b>인용구 박스</b>로 감싸기(한 줄 결론 / 서식이 가장 중요할 때 / 큰 파일을 여러 개)</td></tr>
+        <tr><td class="g">|</td><td>표</td><td>에디터 <b>표 버튼</b>으로 진짜 표 생성 + 첫 행(제목 줄) <b>연한 배경색</b></td></tr>
+      </tbody>
+    </table>
+    <p class="warn">⚠️ 서식을 다 입힌 뒤 <code>**</code> 기호는 반드시 지워 주세요. 최종 발행 글에 <code>**</code> 가 남으면 안 됩니다.</p>
+    <div class="row">
+      <button type="button" data-copy="guide">🎨 서식 가이드 복사 (제미나이에 함께 붙여넣기)</button>
+    </div>
+    <div class="status" id="st-guide"></div>
+  </div>
+
+  <h2 class="sec">2. 본문 — ■ · ▶ · | 표 · **굵게** 표시가 담긴 평문 복사</h2>
+  <div class="card">
+    <div class="row" style="margin:0 0 10px">
+      <button type="button" data-copy="part1">본문 1부 복사</button>
+      <button type="button" data-copy="part2">본문 2부 복사</button>
+      <button type="button" class="ghost" data-copy="all">본문 전체 복사</button>
+      <a href="#part2-head" style="font-size:13px">본문 2부 위치 보기 ↓</a>
+    </div>
+    <div class="status" id="st-body"></div>
+    <p class="note"><strong>복사되는 글자와 아래 화면에 보이는 글자가 완전히 같습니다.</strong>
+      기호를 하나도 지우지 않고 평문으로 복사하므로, 제미나이가 <b>■</b> 줄(대제목+구분선) ·
+      <b>▶</b> 줄(소제목+구분선) · <b>|</b> 줄(진짜 표) · <b>**</b> 표시(굵게) ·
+      인용구 문구(한 줄 결론)를 기준으로 툴바 서식을 입힐 수 있습니다.
+      1부를 붙여넣고 그 끝에 2부를 이어 붙이세요.</p>
+    <div class="legend">
+      <span><b>■</b> 12개 — 대제목</span>
+      <span><b>▶</b> 14개 — 소제목</span>
+      <span><b>|</b> 표 12줄 — 진짜 표</span>
+      <span><b>**</b> 47곳 — 굵게</span>
+      <span><b>[이미지 N 삽입 위치]</b> 6곳</span>
+      <span><b>📌 함께 보면 좋은 글</b> 하단</span>
+    </div>
+
+    <div class="parthead" id="part1-head"><h3>1부 (도입 · 비교표 · ①~④)</h3>
+      <span>4,914자</span></div>
+    <pre class="doc" id="pre-part1">무료로 PDF 변환을 하려고 사이트를 열면 처음 만나는 화면은 대부분 비슷합니다. 파일을 끌어다 놓는 네모 칸 하나, 그리고 '무료'라는 문구. 그런데 워드 문서를 넣고 변환 버튼을 누른 뒤에야 알게 되는 것들이 있습니다. '오늘 사용 횟수를 다 썼습니다', '파일이 너무 큽니다', '워터마크가 붙었습니다' 같은 안내입니다. 급하게 제출할 서류를 들고 그 화면을 만나면 다시 다른 사이트를 찾아 헤매게 됩니다.
+
+이 글은 2026년 12월 8일 기준으로 PDF24, iLovePDF, Smallpdf, Adobe Acrobat 온라인, FreeConvert, Convertio, PDF2Go 7곳의 공식 페이지를 직접 열어 **지원 형식, 무료 한도, 회원가입 필요 여부, 파일 보관 시간**을 확인하고 정리한 것입니다. 그중 iLovePDF에서는 워드(docx)·엑셀(xlsx)·파워포인트(pptx) 테스트 파일을 직접 만들어 각각 변환해 보고, 결과 PDF의 페이지 수와 용지 크기, 한글이 그림이 아니라 글자로 살아 있는지까지 확인했습니다.
+
+&gt; **한 줄 결론** — 워드·엑셀·PPT·이미지를 횟수 걱정 없이 바꾸려면 **PDF24**가 가장 편합니다. 공식 페이지에 '제한 없음'으로 표시되어 있고 가입도 필요 없습니다.
+&gt; **서식이 가장 중요할 때** — 제출용 이력서나 계약서처럼 원본 모양이 그대로여야 한다면 **Adobe Acrobat 온라인**(100MB)과 **PDF24**가 안전합니다.
+&gt; **큰 파일을 여러 개** — 1GB짜리 파일이나 여러 개를 한 번에 돌린다면 **FreeConvert**(하루 20변환분)나 **Convertio**(24시간 10크레딧)를 고르세요.
+
+[이미지 1 삽입 위치]
+
+■ 7곳 무료 조건 한눈에 비교
+
+표부터 보겠습니다. 아래 값은 각 사이트의 공식 페이지에 적힌 내용이고, 공개되지 않은 항목은 추측해서 채우지 않고 '표시 없음'으로 두었습니다.
+
+[2026년 12월 8일 각 사이트 공식 페이지 확인 기준]
+사이트 | 지원 형식(→PDF) | 무료 조건 | 회원가입 | 파일 보관
+PDF24 | DOC·DOCX, XLS·XLSX, PPT·PPTX, 이미지 | 제한 없음 | 불필요 | 마지막 사용 후 1시간 내 삭제
+iLovePDF | DOC·DOCX, XLS·XLSX, PPT·PPTX, 이미지 | 필수 도구·제한된 처리(수치 미표기) | 불필요 | 최대 2시간
+Smallpdf | DOC·DOCX, XLS·XLSX, PPT·PPTX, 이미지 등 20여 형식 | 하루 2회 변환 | 불필요 | 1시간 후 자동 삭제
+Adobe Acrobat | DOC·DOCX·RTF·TXT, XLS·XLSX, PPT·PPTX, 이미지·PSD·AI 등 | 100MB, 로그인 없이 1회 작업·1회 다운로드 | 선택 | 미로그인 시 곧 삭제
+FreeConvert | DOC·DOCX, XLS·XLSX, PPT·PPTX, 이미지 등 | 1GB, 하루 20변환분(파일당 5분) | 불필요 | 8시간 후 자동 삭제
+Convertio | 200가지 이상 형식 | 1GB, 24시간 10크레딧·동시 10개 | 불필요 | 업로드 즉시 삭제, 결과 24시간
+PDF2Go | Word·Excel·PowerPoint·이미지·HTML·EPUB 등 | 가입 없이 50MB | 불필요 | 표시 없음
+
+[이미지 2 삽입 위치]
+
+▶ 표에서 먼저 볼 세 가지
+
+첫째는 **지원 형식**입니다. 워드 파일은 대부분의 사이트가 doc와 docx를 모두 받습니다. 엑셀은 xls·xlsx, 파워포인트는 ppt·pptx까지 받는 곳이 PDF24·iLovePDF·Smallpdf·Adobe·FreeConvert·Convertio·PDF2Go로 확인됐습니다. 문제는 한글(hwp)입니다. 이 글에서 확인한 7곳 중 hwp를 직접 받는 곳은 없었습니다. 한글 문서는 한글 프로그램에서 'PDF로 저장'하거나, 한글에서 docx로 내보낸 뒤 변환해야 합니다.
+
+둘째는 **무료 조건의 단위**가 사이트마다 다르다는 점입니다. Smallpdf는 '하루 2회'라는 횟수로 자르고, Adobe와 PDF2Go는 '100MB·50MB'라는 용량으로 자릅니다. FreeConvert와 Convertio는 '20분·10크레딧'처럼 서버가 일한 시간으로 셉니다. PDF24만 '제한 없음'이라고 적어 두었습니다. 그래서 내가 하려는 작업이 몇 장·몇 MB짜리인지 먼저 세어 보고 사이트를 고르는 편이 헛걸음을 줄입니다.
+
+셋째는 **파일 보관 시간**입니다. 회사 문서나 신분증 사본을 올릴 때는 이 항목이 가장 중요합니다. PDF24는 마지막 사용 후 1시간 이내, Smallpdf는 1시간 후, iLovePDF는 최대 2시간, FreeConvert는 8시간, Convertio는 업로드 즉시 삭제(결과물은 24시간)라고 안내합니다. PDF2Go는 공식 페이지에 삭제 시간을 숫자로 적어 두지 않았습니다.
+
+■ ① PDF24 — 제한 없음, 가입도 필요 없음
+
+주소는 https://tools.pdf24.org/ko/word-to-pdf 입니다. 엑셀은 주소 끝을 excel-to-pdf, 파워포인트는 powerpoint-to-pdf로 바꾸면 됩니다. 페이지 위쪽에 '무료·온라인·제한 없음·안전함' 표시가 붙어 있고, 공식 안내에는 '등록이 필요 없습니다', '구독 함정이나 강제 프리미엄 버전 없음', '시간 제한 없음'이 문장으로 적혀 있습니다.
+
+- **워드** — doc·docx를 PDF로. 'Word가 없어도 됩니다'를 페이지 첫 문장으로 내세웁니다.
+- **엑셀** — 표와 차트를 제자리에 유지한 채 변환한다고 안내합니다.
+- **파워포인트** — 슬라이드마다 한 페이지인 PDF로 바꿉니다.
+- **이미지·기타** — JPG를 비롯한 이미지와 여러 형식을 같은 방식으로 처리합니다.
+- **보관** — 업로드한 파일과 결과물은 마지막 사용 후 1시간 이내에 서버에서 완전히 제거됩니다.
+
+같은 회사가 배포하는 **PDF24 Creator**(Windows 설치형)도 무료입니다. 인터넷에 파일을 올리기 싫은 날에는 이쪽을 쓰면 변환이 내 컴퓨터 안에서 끝납니다. 웹 버전은 화면이 다른 사이트보다 투박하고 광고가 붙지만, 횟수 제한이 없다는 점 하나로 실무에서는 가장 믿을 만합니다. 서류 여러 부를 한 번에 바꿔야 하는 날, '남은 횟수'를 세지 않아도 되는 사이트는 생각보다 드뭅니다.
+
+■ ② iLovePDF — 도구가 나뉜 한국어 화면
+
+주소는 https://www.ilovepdf.com/ko/word_to_pdf 이고, 엑셀은 excel_to_pdf, 파워포인트는 powerpoint_to_pdf입니다. 한국어 화면이 잘 정리되어 있고, 변환한 뒤에 'PDF 합치기·압축·페이지 구성·보호'로 자연스럽게 이어지는 동선이 강점입니다.
+
+무료 조건은 공식 가격 페이지에 **'필수 iLovePDF 도구 이용 가능'**과 **'제한된 문서 처리'**로 적혀 있습니다. 표에는 일괄 처리 '제한됨', 작업당 파일 크기 '제한됨'으로만 표시되고 정확한 숫자는 공개되어 있지 않습니다. 서버에 올린 파일은 공식 FAQ 기준 **최대 2시간** 보관된 뒤 완전히 제거됩니다.
+
+▶ iLovePDF에서 직접 변환해 본 결과
+
+워드 2페이지짜리 문서(표와 글머리 목록 포함)를 넣으니 2페이지 PDF 447KB가 나왔고, 용지는 원본 문서 설정을 따라 612×792pt(레터)였습니다. 엑셀 파일은 시트 2개가 각각 한 페이지씩, 모두 2페이지 PDF 50KB로 나왔습니다. 파워포인트 3장은 720×540pt(4:3 비율 그대로) 3페이지 PDF 260KB가 되었습니다. 세 결과 모두 워터마크는 없었고, 한글은 그림이 아니라 글자로 들어가 있어 선택과 검색이 되었습니다. 로그인하지 않고 진행했습니다.
+
+장점은 한국어 안내와 도구 연결, 단점은 공개되지 않은 무료 한도입니다. 한두 개를 급히 바꾸는 날에는 설명이 필요 없을 만큼 편합니다.
+
+■ ③ Smallpdf — 하루 2회, 화면이 가장 단순
+
+주소는 https://smallpdf.com/kr/word-to-pdf 입니다. 공식 고객센터에는 비회원과 무료 계정 모두 **하루 최대 2회 변환**으로 적혀 있고, 무료 범위에서는 다운로드에도 제한이 붙습니다. 업로드한 파일은 **1시간 후 자동 삭제**됩니다.
+
+지원 범위는 워드(doc·docx)뿐 아니라 엑셀(xls·xlsx), 파워포인트(ppt·pptx), 그리고 이미지를 포함한 20여 가지 형식입니다. 공식 페이지는 '파일을 한 번에 모두 업로드하면 즉시 하나의 PDF로' 변환된다고 안내합니다. 40가지가 넘는 도구를 한 화면에 모아 두어, 변환한 PDF를 압축하거나 서명하는 다음 단계로 넘어가기 쉽습니다.
+
+다만 하루 2회는 생각보다 빨리 소진됩니다. 서류 세 부를 바꾸는 날에는 첫 부에서 두 번을 쓰고 세 번째에 막힐 수 있습니다. 그런 날에는 처음부터 PDF24를 함께 열어 두는 편이 낫습니다.
+
+■ ④ Adobe Acrobat 온라인 — 원본 서식이 가장 정확
+
+주소는 https://www.adobe.com/kr/acrobat/online/word-to-pdf.html 입니다. PDF를 만든 회사답게 '문서의 서식, 글꼴, 이미지, 정렬이 작성자의 의도대로 정확하게 유지된다'는 점을 앞세웁니다.
+
+공식 도움말 기준으로 'PDF로 변환' 도구는 **DOC, DOCX, RTF, TXT, XLS, XLSX, PPT, PPTX, BMP, GIF, JPEG, JPG, PNG, PSD, TIF, TIFF, AI, FORM, INDD**를 한 도구에서 받습니다. 용량은 **100MB 이하**입니다. 무료 조건은 **Adobe ID 없이 한 번의 작업과 한 번의 다운로드**이고, 로그인하지 않으면 작업이 끝난 뒤 파일이 서버에서 곧 삭제됩니다.
+
+장점은 형식 범위와 서식 정확도, 단일 파일 처리의 안정감입니다. 단점은 무료 횟수가 가장 적다는 점과, 여러 파일을 한 번에 돌리는 일괄 변환이 없다는 점입니다. 이력서·계약서·제출 서류처럼 '한 부만 완벽하게'가 중요한 날에 어울립니다.</pre>
+
+    <div class="parthead" id="part2-head"><h3>2부 (⑤~⑦ · 변환 테스트 · 확인사항 · FAQ · 마무리)</h3>
+      <span>4,626자</span></div>
+    <pre class="doc" id="pre-part2">■ ⑤ FreeConvert — 1GB, 하루 20분
+
+주소는 https://www.freeconvert.com/word-to-pdf 입니다. 무료 사용자는 **파일당 1GB, 하루 20변환분, 파일당 5분**의 처리 시간을 받습니다. 사진과 문서 변환은 보통 1분 안에 끝나므로 하루 스무 개 남짓을 처리할 수 있습니다. 계정을 만들지 않아도 같은 혜택이 적용되고, 파일은 **8시간 후 자동 삭제**됩니다(256비트 SSL 암호화 안내).
+
+강점은 **고급 설정**입니다. 업로드 칸 옆 톱니바퀴 아이콘에서 변환 파라미터를 조정할 수 있고, 여러 파일을 한 번에 넣는 일괄 변환도 됩니다. 워드·엑셀·PPT·이미지·전자책까지 폭넓게 다루므로, 형식이 제각각인 파일 더미를 한 번에 PDF로 바꿔야 할 때 유용합니다. 영어 화면이라는 점은 감안해야 합니다.
+
+■ ⑥ Convertio — 200가지 형식, 일괄 변환
+
+주소는 https://convertio.co/kr/docx-pdf/ 이고 한국어 페이지가 따로 있습니다. 공식 도움말 기준 무료 등급은 **파일당 최대 1GB, 24시간에 변환 크레딧 10개, 동시 변환 10개**입니다. 대부분의 문서·이미지 변환이 1크레딧을 쓰므로 하루 열 번 남짓 돌릴 수 있습니다. 업로드한 파일은 변환 직후 삭제되고 결과물은 24시간 안에 정리됩니다.
+
+컴퓨터는 물론 Google Drive, Dropbox, URL에서 파일을 가져올 수 있고, 여러 개를 올리면 지정한 순서대로 처리합니다. 200가지가 넘는 형식을 다루니 '이 확장자도 되나' 싶은 파일이 있을 때 마지막으로 열어 볼 곳입니다. 무료 사용자는 처리 우선순위가 낮아 대기 시간이 생길 수 있습니다.
+
+■ ⑦ PDF2Go — 가입 없이 50MB, 양방향 변환
+
+주소는 https://www.pdf2go.com/word-to-pdf 입니다. 공식 FAQ에 **가입 없이 50MB까지** 변환할 수 있고, 무료 계정이나 유료 요금제로 한도가 올라간다고 적혀 있습니다. 운영사는 독일 QaamGo GmbH이며 GDPR을 준수한다고 안내합니다.
+
+워드→PDF뿐 아니라 PDF→워드, 엑셀·파워포인트·JPG·PNG·EPUB·DjVu·TXT·HTML을 양방향으로 다룹니다. 스캔한 문서를 글자로 살리는 **OCR 옵션**을 변환할 때 함께 켤 수 있다는 점도 다른 곳과 다릅니다. 영어 화면이고 파일 삭제 시간은 공식 페이지에 숫자로 표시되어 있지 않습니다.
+
+■ 직접 변환해 본 결과 — 워드·엑셀·PPT
+
+말로만 '서식이 유지됩니다'라고 하면 믿기 어려우니, 같은 조건으로 세 가지를 돌려 봤습니다. 아래는 2026년 12월 8일 iLovePDF에서 로그인 없이 진행한 결과입니다.
+
+[테스트 파일은 모두 직접 제작 · 2026-12-08 iLovePDF에서 변환]
+원본 | 원본 크기 | 결과 PDF | 용지 크기 | 확인한 점
+워드 docx(2페이지, 표·글머리) | 36.5KB | 2페이지 · 447KB | 612×792pt(레터) | 표 테두리와 줄바꿈 유지, 한글 선택·검색 가능
+엑셀 xlsx(시트 2개) | 5.4KB | 2페이지 · 50KB | 612×792pt | 시트마다 한 페이지, 셀 값이 글자로 살아 있음
+파워포인트 pptx(3장) | 29.5KB | 3페이지 · 260KB | 720×540pt | 슬라이드마다 한 페이지, 4:3 비율 유지
+
+[이미지 3 삽입 위치]
+
+▶ 엑셀이 여러 페이지로 넘어갈 때
+
+엑셀은 '보이는 대로'가 아니라 '인쇄 설정대로' PDF가 됩니다. 표가 오른쪽으로 길면 A4 한 장에 담기지 않고 옆으로 두세 장으로 쪼개집니다. 이때는 변환 전에 엑셀에서 **페이지 레이아웃 → 인쇄 영역 설정**으로 범위를 잡고, **너비를 1페이지로 맞춤**으로 지정한 뒤 저장하세요. 사이트는 이 설정을 그대로 따라 인쇄합니다. 시트가 여러 개면 시트마다 한 페이지씩 나오므로, 결과 페이지 수는 '시트 수'와 '인쇄 영역'으로 결정됩니다.
+
+▶ PPT는 '슬라이드 크기'를 그대로 씁니다
+
+파워포인트는 슬라이드 한 장이 PDF 한 페이지가 됩니다. 테스트에서도 3장이 3페이지로 나왔고, 용지도 A4가 아니라 슬라이드 비율(720×540pt)을 그대로 따랐습니다. A4로 받고 싶다면 파워포인트의 **디자인 → 슬라이드 크기**에서 용지를 A4로 바꾼 뒤 변환하거나, 인쇄 메뉴에서 '슬라이드 1장을 A4 한 장에' 배치해 PDF로 저장하세요. 세로 슬라이드를 만들었다면 결과도 세로 페이지가 됩니다.
+
+▶ 워드에서 가장 흔한 사고는 글꼴
+
+워드 문서가 PDF로 바뀌는 순간, 문서에 쓰인 글꼴이 변환 서버에 없으면 비슷한 글꼴로 대체되면서 줄이 밀리거나 표가 다음 장으로 넘어갑니다. 특히 회사 전용 글꼴, 예쁜 손글씨체, 일부 무료 배포 글꼴에서 자주 생깁니다. 제출 직전이라면 결과 PDF를 열어 **첫 장과 마지막 장의 줄바꿈**을 꼭 확인하세요. 글꼴이 바뀌었다면 워드에서 'PDF로 저장'을 직접 하는 편이 가장 정확합니다.
+
+[이미지 4 삽입 위치]
+
+■ 변환 전에 확인할 것
+
+- **원본은 지우지 않기** — 결과가 흐리거나 순서가 틀렸을 때 다시 뽑을 유일한 자료입니다.
+- **민감한 문서는 보관 시간 확인** — 신분증, 계약서, 통장 사본은 1~2시간 안에 지워 주는 곳(PDF24·Smallpdf·iLovePDF)이 낫습니다. 급하면 PDF24 Creator처럼 내 컴퓨터 안에서 끝나는 방법을 쓰세요.
+- **파일 이름을 미리 정리** — 여러 파일을 한 번에 올리면 이름순으로 정렬됩니다. '1, 10, 2' 순서로 어긋나기 쉬우니 01, 02처럼 두 자리로 맞춰 두세요.
+- **암호가 걸린 파일** — 비밀번호가 걸린 문서는 변환이 거부될 수 있습니다. 먼저 잠금을 푼 뒤 변환하세요.
+- **스캔 문서는 OCR** — 사진으로 찍은 문서의 글자를 복사·검색하려면 변환이 아니라 글자 인식(OCR)이 필요합니다. PDF2Go와 Adobe가 이 기능을 함께 제공합니다.
+- **결과 첫 장 열어 보기** — 워터마크, 페이지 수, 글꼴을 10초만 확인하면 다시 하는 일이 크게 줄어듭니다.
+
+[이미지 5 삽입 위치]
+
+■ 자주 묻는 질문
+
+▶ Q. 회원가입 없이 횟수 제한도 없는 곳은 어디인가요?
+PDF24입니다. 공식 페이지에 '제한 없음'으로 표시되어 있고, 가입 없이 워드·엑셀·PPT·이미지를 모두 변환할 수 있습니다.
+
+▶ Q. 한글(hwp) 파일도 PDF로 바꿀 수 있나요?
+이 글에서 확인한 7곳 중 hwp를 직접 받는 곳은 없었습니다. 한글 프로그램에서 'PDF로 저장'하거나, '다른 이름으로 저장 → docx'로 내보낸 뒤 사이트에 올리세요.
+
+▶ Q. 워드 파일 용량이 100MB를 넘습니다.
+Adobe는 100MB까지만 되고, PDF24는 무제한이며 FreeConvert와 Convertio는 1GB까지 받습니다. 파일이 아주 크다면 PDF24나 Convertio를 쓰세요.
+
+▶ Q. 엑셀 표가 옆으로 두 장으로 쪼개졌습니다.
+변환 전에 엑셀에서 인쇄 영역을 잡고 '너비 1페이지로 맞춤'을 지정하세요. 사이트는 인쇄 설정을 그대로 따릅니다.
+
+▶ Q. PPT 슬라이드가 A4가 아니라 이상한 크기로 나옵니다.
+슬라이드 비율이 그대로 유지된 결과입니다. A4가 필요하면 파워포인트에서 슬라이드 크기를 A4로 바꾼 뒤 변환하세요.
+
+▶ Q. 변환했더니 글꼴이 달라졌습니다.
+변환 서버에 해당 글꼴이 없어 비슷한 글꼴로 대체된 경우입니다. 워드에서 직접 'PDF로 저장'하는 방법이 가장 정확합니다.
+
+▶ Q. 워터마크가 붙는 사이트가 있나요?
+이번에 확인한 7곳은 공식 안내에 워터마크 언급이 없었고, 직접 변환한 iLovePDF 결과에도 없었습니다. 다만 무료 정책이 바뀌면 함께 달라질 수 있으니 첫 장을 열어 확인하세요.
+
+▶ Q. 업로드한 파일은 언제 지워지나요?
+PDF24는 1시간 이내, Smallpdf는 1시간 후, iLovePDF는 최대 2시간, FreeConvert는 8시간, Convertio는 업로드 즉시(결과물 24시간)입니다. PDF2Go는 공식 페이지에 시간이 표시되어 있지 않습니다.
+
+▶ Q. 무료로 바꾼 PDF를 회사 업무에 써도 되나요?
+사이트 이용 약관과 별개로, 문서의 저작권은 원본 권리자에게 있습니다. 남의 자료를 PDF로 바꿔 배포하는 것은 별도의 권리 문제이므로 원본 권한을 함께 확인하세요.
+
+■ 마무리 — 상황별로 이렇게 고르세요
+
+정리하면 이렇습니다. **횟수 걱정 없이** 워드·엑셀·PPT·이미지를 모두 바꾸려면 PDF24, **제출용 서식이 가장 중요하면** Adobe Acrobat 온라인(100MB)이나 PDF24, **급할 때 한두 부**면 iLovePDF나 Smallpdf(하루 2회), **1GB급 큰 파일이나 여러 개를 한 번에**면 FreeConvert(하루 20분)나 Convertio(24시간 10크레딧), **가입 없이 50MB 안에서 양방향 변환과 OCR까지** 원하면 PDF2Go입니다.
+
+어떤 사이트를 고르든 순서는 같습니다. 원본 파일의 형식과 용량을 먼저 확인하고, 인쇄 설정(엑셀 인쇄 영역, PPT 슬라이드 크기)을 정리한 뒤, 첫 파일 하나만 변환해 페이지 수와 글꼴을 확인하세요. 이 순서만 지켜도 다시 변환하는 일이 크게 줄어듭니다.
+
+[이미지 6 삽입 위치]
+
+📌 함께 보면 좋은 글
+· PDF 용량 줄이기 및 여러 PDF 파일 무료 합치기·분할 방법 비교
+· 엑셀 인쇄영역 설정 및 한 페이지 출력 방법
+· 설치 없이 바로 쓰는 무료 이미지 용량 줄이기·압축 사이트 TOP 7</pre>
+  </div>
+
+  <h2 class="sec">3. 이미지 6장 — 순수 PNG 복사 (Ctrl+V용)</h2>
+  <p class="note">본문의 <code>[이미지 N 삽입 위치]</code>를 지우고, 아래 버튼을 누른 뒤 네이버 에디터에서 Ctrl+V 하세요. 이미지는 이 페이지와 같은 곳(img/)에서 불러오므로 복사가 막히지 않습니다. 모두 1600×900입니다.</p>
+  <div class="grid" id="grid"></div>
+
+  <h2 class="sec">4. 발행 메모</h2>
+  <div class="card">
+    <details open>
+      <summary>제목 후보·이미지 삽입 위치·내부링크·사실 확인 기록</summary>
+      <pre class="memo">■ 글 제목
+
+최종 제목(권장):
+무료 PDF 변환 사이트 TOP 7｜워드·엑셀·PPT·이미지 한 번에 PDF로
+
+제목 후보 4개:
+1) 무료 PDF 변환 사이트 TOP 7 비교｜무료 한도·회원가입·파일 보관까지
+2) 워드·엑셀·PPT·이미지를 PDF로 바꾸는 무료 사이트 7곳｜가입 없이
+3) 회원가입 없이 워드·엑셀을 PDF로 바꾸는 방법｜사이트별 무료 조건 정리
+4) 무료 PDF 변환기 추천 TOP 7｜1GB 대용량부터 엑셀 인쇄 영역까지
+
+■ 발행 설정
+카테고리: software
+공개 설정: 전체공개
+글자 수: 본문 9,542자(공백 포함, 이미지 자리표시자 제외)
+구성: ■ 대제목 12개 · ▶ 소제목 14개 · 굵게 47곳 · 표 12줄 · 이미지 6장
+확인 날짜: 2026년 12월 8일
+
+■ 추천 태그 10개
+#PDF변환사이트, #무료PDF변환, #워드PDF변환, #엑셀PDF변환, #PPT PDF변환, #이미지PDF변환, #PDF24, #iLovePDF, #Smallpdf, #AdobeAcrobat
+
+■ 이미지 삽입 순서 (01 → 06, 모두 1600×900)
+1) 01_cover.jpg — 세 줄 요약 다음
+2) 02_comparison_table.png — '7곳 무료 조건 한눈에 비교' 표 아래
+3) 03_ilovepdf_test.png — '직접 변환해 본 결과' 표 아래
+4) 04_format_rules.png — '워드에서 가장 흔한 사고는 글꼴' 문단 다음
+5) 05_limits.png — '변환 전에 확인할 것' 체크리스트 아래
+6) 06_closing.png — '마무리 — 상황별로 이렇게 고르세요' 다음, 내부링크 위
+
+※ 이미지 3은 공식 화면의 메뉴 이름과 실제 변환 결과를 기준으로 자체 제작한 '설명용 재구성 화면'입니다. 실제 화면 캡처가 아닙니다.
+※ 이미지 1·2·4·5·6은 자체 제작 이미지입니다.
+
+■ 본문 하단 📌 함께 보면 좋은 글 (내부링크 3건, 실제 발행 URL)
+- PDF 용량 줄이기 및 여러 PDF 파일 무료 합치기·분할 방법 비교 — https://blog.naver.com/yappzone/224506010429
+- 엑셀 인쇄영역 설정 및 한 페이지 출력 방법 — https://blog.naver.com/yappzone/224506484122
+- 설치 없이 바로 쓰는 무료 이미지 용량 줄이기·압축 사이트 TOP 7 — https://blog.naver.com/yappzone/224506783573
+
+■ 검증 기록 (2026-12-08 직접 확인)
+- PDF24: 한국어 Word/Excel/PowerPoint 변환 페이지에서 '무료·온라인·제한 없음·안전함', '등록이 필요 없습니다', '구독 함정 없음', '파일은 마지막 사용 후 1시간 이내 완전 제거' 확인.
+- iLovePDF: 가격 페이지 무료 = '필수 iLovePDF 도구 이용 가능 + 제한된 문서 처리', 일괄 처리 '제한됨', 작업당 파일 크기 '제한됨'(정확한 수치 미표기). FAQ '파일은 최대 2시간 보관'.
+- Smallpdf: 공식 고객센터 '비회원·무료 계정 하루 최대 2회 변환', 무료는 다운로드 제한, Word 페이지 'DOC·XLS·PPT·이미지 등 20여 형식, 여러 파일을 한 번에 하나의 PDF로, 1시간 후 자동 삭제'.
+- Adobe Acrobat 온라인: 도움말 기준 'PDF로 변환' 지원 형식 DOC·DOCX·RTF·TXT·XLS·XLSX·PPT·PPTX·BMP·GIF·JPEG·JPG·PNG·PSD·TIF·TIFF·AI·FORM·INDD, 100MB 제한, Adobe ID 없이 1회 작업·1회 다운로드, 미로그인 시 서버에서 곧 삭제.
+- FreeConvert: 가격 페이지 '무료 사용자 하루 20변환분, 파일당 5분, 계정 불필요', 변환 페이지 '1GB·8시간 후 자동 삭제·256비트 SSL'.
+- Convertio: 공식 도움말 '무료 등급 파일당 최대 1GB, 24시간 10크레딧, 동시 10개', DOCX→PDF 페이지 '업로드 즉시 삭제, 결과 24시간'.
+- PDF2Go: Word→PDF 페이지 '가입 없이 50MB, 무료 계정·유료로 한도 확대, OCR 옵션', 운영사 QaamGo GmbH(GDPR).
+
+■ 직접 변환 테스트 (2026-12-08, iLovePDF, 로그인 없이)
+- 워드: 직접 만든 docx(36.5KB, 2페이지, 3×3 표·글머리 목록) → PDF 2페이지 447KB, 612×792pt(레터, 원본 문서 용지 설정 따름), 표 테두리·줄바꿈 유지, 한글 텍스트 선택·검색 가능, 워터마크 없음.
+- 엑셀: xlsx(5.4KB, 시트 2개) → PDF 2페이지 50KB, 시트마다 한 페이지, 셀 값이 글자로 추출됨.
+- 파워포인트: pptx(29.5KB, 3장) → PDF 3페이지 260KB, 720×540pt(4:3 비율 유지), 슬라이드마다 한 페이지.
+- PDF 메타데이터 Producer는 'www.ilovepdf.com'으로 기록됨.
+
+■ 미확인·주의
+- iLovePDF 무료 상태의 정확한 파일 수·용량 한도는 공식 페이지에 숫자로 공개되어 있지 않습니다(본문에 '수치 미표기'로 적음).
+- Smallpdf 무료 파일 용량 한도는 공식 도움말에 숫자가 없어 '표준 한도'로만 적었습니다.
+- PDF2Go의 파일 삭제 시간은 공식 페이지에 표시가 없어 '표시 없음'으로 적었습니다.
+- hwp(한글) 파일을 직접 받는 사이트는 이번 7곳 중 없었습니다(본문에 명시).
+- 워터마크는 직접 변환한 iLovePDF 결과에서 없음을 확인했고, 나머지는 공식 안내에 언급이 없어 그대로 적었습니다.</pre>
+    </details>
+  </div>
+
+  <div class="topbar" style="margin-top:22px">
+    <a href="../../">← 목록으로 돌아가기</a>
+    <a href="../2026-12-08-jpg-to-pdf-top7/">← 짝 글: JPG PDF 변환 TOP 7</a>
+    <a href="../2026-12-08-pdf-jpg-top7/">← 짝 글: PDF JPG 변환 TOP 7</a>
+  </div>
+</div>
+<script>
+const TITLE = "무료 PDF 변환 사이트 TOP 7｜워드·엑셀·PPT·이미지 한 번에 PDF로";
+const TAGS = "PDF변환사이트, 무료PDF변환, 워드PDF변환, 엑셀PDF변환, PPT PDF변환, 이미지PDF변환, PDF24, iLovePDF, Smallpdf, AdobeAcrobat";
+const TAGS_ARR = ["PDF변환사이트", "무료PDF변환", "워드PDF변환", "엑셀PDF변환", "PPT PDF변환", "이미지PDF변환", "PDF24", "iLovePDF", "Smallpdf", "AdobeAcrobat"];
+const META = "제목: 무료 PDF 변환 사이트 TOP 7｜워드·엑셀·PPT·이미지 한 번에 PDF로\n카테고리: software\n공개: 전체공개\n태그: PDF변환사이트, 무료PDF변환, 워드PDF변환, 엑셀PDF변환, PPT PDF변환, 이미지PDF변환, PDF24, iLovePDF, Smallpdf, AdobeAcrobat";
+const GUIDE = "🎨 제미나이용 네이버 스마트에디터 서식 가이드\n\n아래 본문을 네이버 스마트에디터 ONE에 붙여넣은 뒤, 툴바로 서식을 입혀 주세요.\n\n1) ■ 로 시작하는 줄 → 대제목\n   · 글자 크기 24px(제목) + 굵게 + 줄 아래 가로 구분선\n2) ▶ 로 시작하는 줄 → 소제목\n   · 글자 크기 19px(소제목) + 굵게 + 줄 아래 가로 구분선\n3) 일반 본문 문단 → 15px / 이미지 캡션 → 13px 회색\n4) **...** 로 감싼 부분 → 굵게(Bold)\n   · 한 줄 결론·서식이 가장 중요할 때·큰 파일을 여러 개 같은 라벨, 사이트 이름, 장단점 키워드도 굵게\n5) 맨 앞의 '한 줄 결론 / 서식이 가장 중요할 때 / 큰 파일을 여러 개' 세 줄 → 인용구 박스\n6) | 로 구분된 표 → 에디터 표 버튼으로 진짜 표 만들기\n   · 첫 행(사이트 | 무료 조건 | …)과 테스트 결과표 첫 행은 연한 배경색\n7) [이미지 N 삽입 위치] 표시는 지우고 그 자리에 N번 이미지를 넣습니다. (캡션 13px 회색)\n8) 서식을 다 입힌 뒤 ** 기호는 반드시 지워 주세요. 최종 글에 ** 가 남으면 안 됩니다.";
+const IMAGES = [{"file": "01_cover.jpg", "title": "대표 이미지 — 워드·엑셀·PPT·이미지가 PDF 하나로", "pos": "세 줄 요약 다음", "note": "자체 제작"}, {"file": "02_comparison_table.png", "title": "7곳 무료 조건 비교표", "pos": "비교표 아래", "note": "자체 제작"}, {"file": "03_ilovepdf_test.png", "title": "iLovePDF 변환 화면과 결과(재구성)", "pos": "직접 변환 결과 표 아래", "note": "설명용 재구성 화면"}, {"file": "04_format_rules.png", "title": "형식별로 걸리는 지점과 변환 전 할 일", "pos": "워드 글꼴 문단 다음", "note": "자체 제작"}, {"file": "05_limits.png", "title": "무료 한도의 단위와 파일 보관 시간", "pos": "변환 전 확인 체크리스트 아래", "note": "자체 제작"}, {"file": "06_closing.png", "title": "상황별 선택 요약", "pos": "마무리 문단 다음", "note": "자체 제작"}];
+
+function msg(id, ok, text) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.className = "status " + (ok ? "ok" : "err");
+  el.textContent = text;
+  clearTimeout(el._t);
+  el._t = setTimeout(() => { el.className = "status"; }, 2800);
+}
+
+async function writeText(t) {
+  try { await navigator.clipboard.writeText(t); return true; }
+  catch (e) {
+    const ta = document.createElement("textarea");
+    ta.value = t; ta.style.position = "fixed"; ta.style.top = "-1000px";
+    document.body.appendChild(ta); ta.select();
+    let ok = false;
+    try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+}
+
+function bodyText(which) {
+  const p1 = document.getElementById("pre-part1").textContent;
+  const p2 = document.getElementById("pre-part2").textContent;
+  if (which === "all") return p1 + "\n\n" + p2;
+  return which === "part2" ? p2 : p1;
+}
+
+document.querySelectorAll("button[data-copy]").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const what = btn.dataset.copy;
+    let text = "", where = "st-meta", done = "";
+    if (what === "title") { text = TITLE; done = "제목을 복사했어요"; }
+    else if (what === "tags") { text = TAGS; done = "태그 10개를 복사했어요 (네이버 태그 칸에 한 번에 붙여넣기)"; }
+    else if (what === "meta") { text = META; done = "발행정보를 복사했어요"; }
+    else if (what === "guide") { text = GUIDE; where = "st-guide"; done = "서식 가이드를 복사했어요 (본문과 함께 제미나이에 붙여넣기)"; }
+    else {
+      where = "st-body"; text = bodyText(what);
+      done = what === "all" ? "본문 전체를 평문으로 복사했어요 (■ ▶ | ** 기호 그대로)" : (what === "part2" ? "본문 2부를 복사했어요" : "본문 1부를 복사했어요");
+    }
+    const ok = await writeText(text);
+    msg(where, ok, ok ? done : "복사에 실패했습니다. 아래 본문을 길게 눌러 직접 선택해 복사하세요.");
+  });
+});
+
+document.querySelectorAll("button[data-tag]").forEach((btn) => {
+  btn.addEventListener("click", async () => {
+    const ok = await writeText(TAGS_ARR[Number(btn.dataset.tag)] || "");
+    msg("st-meta", ok, ok ? "태그 하나를 복사했어요" : "복사에 실패했습니다.");
+  });
+});
+
+function buildGrid() {
+  const grid = document.getElementById("grid");
+  IMAGES.forEach((it, i) => {
+    const card = document.createElement("div"); card.className = "imgcard";
+    const img = document.createElement("img");
+    img.className = "thumb"; img.src = "img/" + it.file; img.alt = it.title; img.loading = "lazy";
+    const body = document.createElement("div"); body.className = "body";
+    const name = document.createElement("div"); name.className = "name";
+    name.textContent = (i + 1) + ". " + it.title;
+    const pos = document.createElement("div"); pos.className = "pos"; pos.textContent = "삽입 위치: " + it.pos;
+    const row = document.createElement("div"); row.className = "row"; row.style.margin = "0";
+    const btn = document.createElement("button"); btn.type = "button"; btn.textContent = "PNG로 복사";
+    btn.addEventListener("click", async () => {
+      btn.disabled = true; btn.textContent = "복사 중...";
+      try {
+        const res = await fetch(img.src);
+        const blob = await res.blob();
+        const png = blob.type === "image/png" ? blob : await toPng(blob);
+        await navigator.clipboard.write([new ClipboardItem({ "image/png": png })]);
+        btn.textContent = "복사 완료 · Ctrl+V";
+        setTimeout(() => { btn.textContent = "PNG로 복사"; btn.disabled = false; }, 2200);
+      } catch (e) {
+        btn.textContent = "복사 실패 — 길게 눌러 저장";
+        setTimeout(() => { btn.textContent = "PNG로 복사"; btn.disabled = false; }, 2600);
+      }
+    });
+    const open = document.createElement("a");
+    open.href = "img/" + it.file; open.target = "_blank";
+    open.textContent = "원본 열기";
+    open.style.cssText = "padding:9px 12px;border-radius:10px;background:transparent;color:var(--accent);border:1px solid var(--accent);font-size:14px;font-weight:600;text-decoration:none";
+    row.appendChild(btn); row.appendChild(open);
+    body.appendChild(name); body.appendChild(pos);
+    if (it.note) { const n = document.createElement("div"); n.className = "pos"; n.textContent = "※ " + it.note; body.appendChild(n); }
+    body.appendChild(row);
+    card.appendChild(img); card.appendChild(body);
+    grid.appendChild(card);
+  });
+}
+
+function toPng(blob) {
+  return new Promise((resolve, reject) => {
+    const url = URL.createObjectURL(blob);
+    const im = new Image();
+    im.onload = () => {
+      const c = document.createElement("canvas");
+      c.width = im.naturalWidth; c.height = im.naturalHeight;
+      c.getContext("2d").drawImage(im, 0, 0);
+      c.toBlob((b) => { URL.revokeObjectURL(url); b ? resolve(b) : reject(new Error("convert failed")); }, "image/png");
+    };
+    im.onerror = () => { URL.revokeObjectURL(url); reject(new Error("load failed")); };
+    im.src = url;
+  });
+}
+
+buildGrid();
+</script>
+</body>
+</html>
